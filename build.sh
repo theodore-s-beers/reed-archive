@@ -2,7 +2,6 @@
 
 set -euo pipefail
 
-sort-package-json
 pnpm i
 fd index.html --exec rm {}
 echo '*** Cleared old generated HTML'
